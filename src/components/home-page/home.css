@@ -1,0 +1,30 @@
+.home-content{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    width: 100%;
+}
+.home-container{
+    width: 100%;
+}
+.home-first-section{
+    background-color: rgb(254, 233, 205);
+    height: 60vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.home-first-section div{
+    display: flex;
+}
+.home-image img{
+   width: 40rem;
+  aspect-ratio: 3/2;
+  border-radius: 10px;
+
+}
+.home-second-section{
+    background-color: rgb(243, 244, 245);
+    height: 60vh;
+}

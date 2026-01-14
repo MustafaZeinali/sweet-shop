@@ -5,7 +5,7 @@ export const ContextRoute = createContext();
 const ContextProvider = ({children})=>{
 
     return(
-        <ContextRoute.Provider>
+        <ContextRoute.Provider value={{}}>
             {children}
         </ContextRoute.Provider>
     )
